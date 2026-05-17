@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#1a1a1a"/>
+  
+  <!-- Document -->
+  <path d="M168 80h112l64 64v288c0 8.8-7.2 16-16 16H168c-8.8 0-16-7.2-16-16V96c0-8.8 7.2-16 16-16z" fill="none" stroke="#c8b89a" stroke-width="10" stroke-linejoin="round"/>
+  <!-- Document fold -->
+  <path d="M280 80v48c0 8.8 7.2 16 16 16h48" fill="none" stroke="#c8b89a" stroke-width="10" stroke-linejoin="round"/>
+  <!-- Document lines -->
+  <line x1="192" y1="200" x2="304" y2="200" stroke="#c8b89a" stroke-width="8" stroke-linecap="round" opacity="0.4"/>
+  <line x1="192" y1="240" x2="272" y2="240" stroke="#c8b89a" stroke-width="8" stroke-linecap="round" opacity="0.4"/>
+  <line x1="192" y1="280" x2="296" y2="280" stroke="#c8b89a" stroke-width="8" stroke-linecap="round" opacity="0.4"/>
+  <line x1="192" y1="320" x2="256" y2="320" stroke="#c8b89a" stroke-width="8" stroke-linecap="round" opacity="0.4"/>
+
+  <!-- Fire (pure SVG path) -->
+  <g transform="translate(330, 280)">
+    <path d="M40 120c-28 0-48-20-48-48 0-16 6-30 16-42 2 12 8 20 16 20 0-24 12-48 32-64 -4 16 0 32 12 44 4-8 6-16 6-24 16 16 24 36 24 56 0 32-24 58-58 58z" fill="#ef4444" opacity="0.9"/>
+    <path d="M40 120c-16 0-28-12-28-28 0-12 6-22 14-30 2 8 6 14 12 14 0-16 8-32 20-42 -2 10 0 20 8 28 2-4 4-10 4-16 10 10 16 24 16 38 0 20-16 36-46 36z" fill="#f97316"/>
+    <path d="M40 120c-10 0-16-8-16-18 0-8 4-14 8-18 2 4 4 8 8 8 0-10 4-18 12-24 -2 6 0 12 4 16 2-2 2-6 2-10 6 6 10 14 10 22 0 14-12 24-28 24z" fill="#fbbf24"/>
+  </g>
+
+  <!-- Checkmark badge -->
+  <circle cx="340" cy="180" r="36" fill="#4ade80"/>
+  <polyline points="320,180 334,194 360,166" fill="none" stroke="#1a1a1a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
