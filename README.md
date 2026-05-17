@@ -28,19 +28,19 @@ Kami membawa solusi unik yang menggabungkan:
 
 **1. Halaman Utama (Landing Page)**  
 *Kesan pertama itu penting. Modern, responsif, dengan animasi scroll (AOS).*
-![Landing Page](https://api.microlink.io/?url=https://cv-roast-and-rescue-579995989574.asia-southeast2.run.app&screenshot=true&embed=screenshot.url)
+![Landing Page](screenshots/landing.png)
 
 **2. Dashboard & Progres Skor**  
 *Grafik SVG tanpa dependensi eksternal untuk melacak peningkatan skor CV.*
-![Dashboard](https://api.microlink.io/?url=https://cv-roast-and-rescue-579995989574.asia-southeast2.run.app/dashboard&screenshot=true&embed=screenshot.url)
+![Dashboard](screenshots/dashboard.png)
 
 **3. Hasil Analisis (The Roast)**  
 *Rincian masalah CV dengan rekomendasi metode STAR.*
-![Roast Result](https://api.microlink.io/?url=https://cv-roast-and-rescue-579995989574.asia-southeast2.run.app/roast&screenshot=true&embed=screenshot.url)
+![Roast Result](screenshots/roast.png)
 
 **4. Autentikasi**  
 *Alur login & pendaftaran yang bersih, sederhana, dan aman.*
-![Auth](https://api.microlink.io/?url=https://cv-roast-and-rescue-579995989574.asia-southeast2.run.app/auth&screenshot=true&embed=screenshot.url)
+![Auth](screenshots/auth.png)
 
 ### ✨ Fitur Utama
 - 🤖 **Analisis CV AI:** Gemini 2.5 Pro/Flash menganalisa CV dengan output JSON terstruktur.
