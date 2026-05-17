@@ -12,8 +12,52 @@
 
 ---
 
-## 🏆 Built for #JuaraVibeCoding 2026
+*🌍 [Click here for the English version](#english-version)*
 
+## 🇮🇩 Versi Indonesia
+
+### 🏆 Dibuat untuk #JuaraVibeCoding 2026
+Proyek ini dibangun untuk berkompetisi di hackathon **Juara Vibe Coding 2026**. Aplikasi ini memecahkan masalah besar para *fresh graduate* dan pencari kerja yang sering gagal dalam *screening* ATS (Applicant Tracking System) karena format dan penulisan CV yang kurang optimal.
+
+Kami membawa solusi unik yang menggabungkan:
+- **Problem (30%):** Mengatasi tantangan nyata para pencari kerja yang kesulitan membuat CV ramah ATS dengan memberikan umpan balik (feedback) berbasis metrik yang dapat ditindaklanjuti.
+- **Solution/UX (40%):** Persona AI yang menarik (Sarkastis, Formal, Ramah), rekomendasi perbaikan menggunakan metode STAR, dan *dashboard* pelacakan skor dengan visualisasi data SVG yang indah.
+- **Spark/Wow (30%):** Arsitektur AI *Triple-fallback* (Gemini Pro -> Flash -> Free AI Studio) yang memastikan aplikasi *100% uptime* tanpa error kehabisan *credit*, dukungan bilingual, dan antarmuka *glassmorphism* modern.
+
+### 📸 Tangkapan Layar (Screenshots)
+
+**1. Halaman Utama (Landing Page)**  
+*Kesan pertama itu penting. Modern, responsif, dengan animasi scroll (AOS).*
+![Landing Page](https://api.microlink.io/?url=https://cv-roast-and-rescue-579995989574.asia-southeast2.run.app&screenshot=true&embed=screenshot.url)
+
+**2. Dashboard & Progres Skor**  
+*Grafik SVG tanpa dependensi eksternal untuk melacak peningkatan skor CV.*
+![Dashboard](https://api.microlink.io/?url=https://cv-roast-and-rescue-579995989574.asia-southeast2.run.app/dashboard&screenshot=true&embed=screenshot.url)
+
+**3. Hasil Analisis (The Roast)**  
+*Rincian masalah CV dengan rekomendasi metode STAR.*
+![Roast Result](https://api.microlink.io/?url=https://cv-roast-and-rescue-579995989574.asia-southeast2.run.app/roast&screenshot=true&embed=screenshot.url)
+
+**4. Autentikasi**  
+*Alur login & pendaftaran yang bersih, sederhana, dan aman.*
+![Auth](https://api.microlink.io/?url=https://cv-roast-and-rescue-579995989574.asia-southeast2.run.app/auth&screenshot=true&embed=screenshot.url)
+
+### ✨ Fitur Utama
+- 🤖 **Analisis CV AI:** Gemini 2.5 Pro/Flash menganalisa CV dengan output JSON terstruktur.
+- 🎭 **3 Persona:** Formal, Ramah, atau Sarkastis — pilih gaya kritikanmu.
+- 👥 **4 Kurator:** Eksekutif, Inovator, Analis, atau Generalis.
+- ⭐ **Metode STAR:** Saran perbaikan selalu dalam format *Situation-Task-Action-Result*.
+- 📊 **Pelacakan Skor:** Dashboard dengan grafik SVG *custom*.
+- 🌐 **Bilingual:** Mendukung penuh bahasa Indonesia & Inggris.
+- 🌙 **Mode Gelap/Terang:** Tema *glassmorphism* yang dinamis.
+
+---
+
+<a id="english-version"></a>
+
+## 🇬🇧 English Version
+
+### 🏆 Built for #JuaraVibeCoding 2026
 This project was built to compete in the **Juara Vibe Coding 2026** hackathon. It tackles the massive problem of fresh graduates and job seekers failing ATS (Applicant Tracking System) screenings due to poorly formatted CVs. 
 
 We bring a unique solution by combining:
@@ -21,30 +65,7 @@ We bring a unique solution by combining:
 - **Solution/UX (40%):** Engaging AI personas (Sarcastic, Formal, Friendly), STAR method conversion, and a score tracking dashboard with beautiful SVG data visualization.
 - **Spark/Wow (30%):** Triple-fallback AI architecture (Gemini Pro -> Flash -> Free AI Studio) ensuring 100% uptime, bilingual support, and a highly polished glassmorphism UI.
 
----
-
-## 📸 Screenshots
-
-### 1. Landing Page
-*First impression matters. Modern, responsive, with smooth scroll animations.*
-![Landing Page](https://api.microlink.io/?url=https://cv-roast-and-rescue-579995989574.asia-southeast2.run.app&screenshot=true&embed=screenshot.url)
-
-### 2. Dashboard & Progress Tracking
-*Zero-dependency SVG charts to track CV score improvements over time.*
-![Dashboard](https://api.microlink.io/?url=https://cv-roast-and-rescue-579995989574.asia-southeast2.run.app/dashboard&screenshot=true&embed=screenshot.url)
-
-### 3. Analysis Result (The Roast)
-*Detailed breakdown of issues with STAR method recommendations.*
-![Roast Result](https://api.microlink.io/?url=https://cv-roast-and-rescue-579995989574.asia-southeast2.run.app/roast&screenshot=true&embed=screenshot.url)
-
-### 4. Authentication
-*Simple, clean, and secure authentication flow.*
-![Auth](https://api.microlink.io/?url=https://cv-roast-and-rescue-579995989574.asia-southeast2.run.app/auth&screenshot=true&embed=screenshot.url)
-
----
-
-## ✨ Key Features
-
+### ✨ Key Features
 | Feature | Description |
 |---|---|
 | 🤖 **AI CV Analysis** | Gemini 2.5 Pro/Flash analyzes your CV with structured JSON output |
@@ -52,12 +73,13 @@ We bring a unique solution by combining:
 | 👥 **4 Curators** | Executive, Innovator, Analyst, or Generalist reviewer |
 | ⭐ **STAR Method** | Improvement suggestions formatted in Situation-Task-Action-Result |
 | 📊 **Score Tracking** | Dashboard with SVG charts to track CV score improvement over time |
-| 🔐 **Auth System** | Login/Register to save analysis history |
 | 🌐 **Bilingual** | Full Indonesian & English support |
 | 🌙 **Dark/Light Mode** | Theme toggle with smooth transitions |
 | 📱 **Responsive** | Mobile-first design with PWA manifest |
 
-## 🏗️ Architecture
+---
+
+## 🏗️ Architecture Stack
 
 ```text
 Next.js 15 (App Router)
@@ -95,5 +117,4 @@ npm run dev
 | `GEMINI_API_KEY` | Recommended | Google AI Studio API key (free fallback) |
 
 ## 📜 License
-
 MIT — Built with ❤️ by [Zakaria](https://github.com/zakariamujur6)
